@@ -1,6 +1,8 @@
 // this is different than array
 // array pass by reference
 // and vectors are passed by value
+// but we can pass by reference by using &
+// eg void change(vector<int>&a)
 
 #include<iostream>
 #include<vector>
